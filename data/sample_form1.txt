@@ -1,0 +1,8 @@
+Name: John Doe
+Email: john.doe@example.com
+Phone: +1 415-555-1234
+Date: 2024-12-01
+Address: 123 Market St, San Francisco, CA
+Reason: Application for benefits due to relocation.
+
+

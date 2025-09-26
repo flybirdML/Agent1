@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+pdfplumber
+python-docx
+pandas
+numpy
+pydantic
+pyyaml
+google-generativeai
+pytest
+
+
